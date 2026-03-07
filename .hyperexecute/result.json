@@ -1,0 +1,255 @@
+{
+    "id": "5c314717-0468-421d-8aea-0dcd88dbf151",
+    "created_at": "2026-03-06T20:21:02Z",
+    "update_at": "2026-03-06T20:22:39Z",
+    "global_timeout": 90,
+    "tunnel_name": "",
+    "start_time": "2026-03-06T20:21:17Z",
+    "end_time": "2026-03-06T20:22:39Z",
+    "summary": {
+        "total_time": 82000000000,
+        "execution_time": 82000000000,
+        "total_tasks": 3,
+        "build_time_consumed": 229000000000,
+        "jobTestExecutionTime": "7s",
+        "failed_tasks": 0,
+        "total_stage_info": {
+            "postrun": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 3
+            },
+            "prerun": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 3
+            },
+            "scenario": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 4
+            },
+            "test_discovery": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 3
+            }
+        },
+        "status": "completed",
+        "job_link": "https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=5c314717-0468-421d-8aea-0dcd88dbf151"
+    },
+    "tasks": [
+        {
+            "id": "HYPL-550422-1772828476482724772ELL",
+            "os": "linux",
+            "status": "completed",
+            "remark": "completed",
+            "debug": false,
+            "created_at": "2026-03-06T20:21:16Z",
+            "update_at": "2026-03-06T20:22:39Z",
+            "start_time": "2026-03-06T20:21:17Z",
+            "end_time": "2026-03-06T20:22:39Z",
+            "group_number": 1,
+            "stages": [
+                {
+                    "id": "72a4fd70-681d-47af-b0ad-a420bff7a7b3",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-03-06T20:21:28Z",
+                    "started_at": "2026-03-06T20:21:28Z",
+                    "updated_at": "2026-03-06T20:21:35Z",
+                    "order": 2,
+                    "task_number": 1
+                },
+                {
+                    "id": "7c02c14a-1ec9-43f1-8565-ad5614bbb36d",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-03-06T20:21:36Z",
+                    "started_at": "2026-03-06T20:21:36Z",
+                    "updated_at": "2026-03-06T20:21:36Z",
+                    "order": 3,
+                    "task_number": 1
+                },
+                {
+                    "id": "3eee1044-bd98-4ccf-bbb9-60e534d8e3dc",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "searchItems-1",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-03-06T20:21:36Z",
+                    "started_at": "2026-03-06T20:21:44Z",
+                    "updated_at": "2026-03-06T20:21:58Z",
+                    "order": 4,
+                    "task_number": 1
+                },
+                {
+                    "id": "9930cb30-5f6d-4560-9f2c-d94eb0e3af9f",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "api",
+                    "iteration": 0,
+                    "link": "command.2.0.log",
+                    "created_at": "2026-03-06T20:21:36Z",
+                    "started_at": "2026-03-06T20:21:59Z",
+                    "updated_at": "2026-03-06T20:22:04Z",
+                    "order": 5,
+                    "task_number": 1
+                },
+                {
+                    "id": "e3f4a9c0-e974-4224-acf2-0a263593cdb0",
+                    "type": "postrun",
+                    "status": "completed",
+                    "name": "post",
+                    "iteration": 0,
+                    "link": "post.log",
+                    "created_at": "2026-03-06T20:21:36Z",
+                    "started_at": "2026-03-06T20:22:38Z",
+                    "updated_at": "2026-03-06T20:22:38Z",
+                    "order": 6,
+                    "task_number": 1
+                }
+            ]
+        },
+        {
+            "id": "HYPL-550422-1772828476486812701UGR",
+            "os": "linux",
+            "status": "completed",
+            "remark": "completed",
+            "debug": false,
+            "created_at": "2026-03-06T20:21:16Z",
+            "update_at": "2026-03-06T20:22:31Z",
+            "start_time": "2026-03-06T20:21:17Z",
+            "end_time": "2026-03-06T20:22:31Z",
+            "group_number": 2,
+            "stages": [
+                {
+                    "id": "4b2effbc-4d1e-4c32-9ce0-0659d9343699",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-03-06T20:21:28Z",
+                    "started_at": "2026-03-06T20:21:28Z",
+                    "updated_at": "2026-03-06T20:21:34Z",
+                    "order": 2,
+                    "task_number": 2
+                },
+                {
+                    "id": "2e805164-8c55-450c-8063-c09e8067d078",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-03-06T20:21:34Z",
+                    "started_at": "2026-03-06T20:21:34Z",
+                    "updated_at": "2026-03-06T20:21:34Z",
+                    "order": 3,
+                    "task_number": 2
+                },
+                {
+                    "id": "0cd7d021-0cf4-4fe0-a208-99828fdd3f55",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "searchItems-2",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-03-06T20:21:35Z",
+                    "started_at": "2026-03-06T20:21:42Z",
+                    "updated_at": "2026-03-06T20:21:57Z",
+                    "order": 4,
+                    "task_number": 2
+                },
+                {
+                    "id": "98c43505-1f7b-42e8-b62d-bde57b948151",
+                    "type": "postrun",
+                    "status": "completed",
+                    "name": "post",
+                    "iteration": 0,
+                    "link": "post.log",
+                    "created_at": "2026-03-06T20:21:35Z",
+                    "started_at": "2026-03-06T20:22:31Z",
+                    "updated_at": "2026-03-06T20:22:31Z",
+                    "order": 5,
+                    "task_number": 2
+                }
+            ]
+        },
+        {
+            "id": "HYPL-550422-1772828476491011592OUJ",
+            "os": "linux",
+            "status": "completed",
+            "remark": "completed",
+            "debug": false,
+            "created_at": "2026-03-06T20:21:16Z",
+            "update_at": "2026-03-06T20:22:30Z",
+            "start_time": "2026-03-06T20:21:17Z",
+            "end_time": "2026-03-06T20:22:30Z",
+            "group_number": 3,
+            "stages": [
+                {
+                    "id": "9fd23c87-ffa6-478c-8493-ef7e83961c49",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-03-06T20:21:29Z",
+                    "started_at": "2026-03-06T20:21:28Z",
+                    "updated_at": "2026-03-06T20:21:34Z",
+                    "order": 2,
+                    "task_number": 3
+                },
+                {
+                    "id": "4281ce1b-df11-4790-a26b-e4a073e6908d",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-03-06T20:21:35Z",
+                    "started_at": "2026-03-06T20:21:34Z",
+                    "updated_at": "2026-03-06T20:21:34Z",
+                    "order": 3,
+                    "task_number": 3
+                },
+                {
+                    "id": "0d080b42-8a70-4ae4-9a7d-ad6fc3838446",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "searchItems-3",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-03-06T20:21:35Z",
+                    "started_at": "2026-03-06T20:21:42Z",
+                    "updated_at": "2026-03-06T20:21:55Z",
+                    "order": 4,
+                    "task_number": 3
+                },
+                {
+                    "id": "511e2d69-d196-460b-ad1c-09c24700317b",
+                    "type": "postrun",
+                    "status": "completed",
+                    "name": "post",
+                    "iteration": 0,
+                    "link": "post.log",
+                    "created_at": "2026-03-06T20:21:35Z",
+                    "started_at": "2026-03-06T20:22:30Z",
+                    "updated_at": "2026-03-06T20:22:30Z",
+                    "order": 5,
+                    "task_number": 3
+                }
+            ]
+        }
+    ],
+    "test_ids": null
+}

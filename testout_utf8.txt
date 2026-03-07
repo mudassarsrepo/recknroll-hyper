@@ -1,0 +1,38 @@
+﻿Build started 05-03-2026 18:13:31.
+     1>Project "D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln" on node 1 (Restore target(s)).
+     1>ValidateSolutionConfiguration:
+         Building solution configuration "Debug|Any CPU".
+       _GetAllRestoreProjectPathItems:
+         Determining projects to restore...
+       Restore:
+         X.509 certificate chain validation will use the default trust store selected by .NET for code signing.
+         X.509 certificate chain validation will use the default trust store selected by .NET for timestamping.
+         Restoring packages for D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj...
+     1>D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'Microsoft.NET.Test.Sdk (>= 18.0.1)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+     1>D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'Selenium.WebDriver (>= 4.38.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+     1>D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'Reqnroll.NUnit (>= 2.4.1)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+     1>D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'nunit (>= 4.4.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+     1>D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'NUnit3TestAdapter (>= 5.2.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+     1>D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'FluentAssertions (>= 8.8.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+         Assets file has not changed. Skipping assets file writing. Path: D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\obj\project.assets.json
+         Failed to restore D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj (in 78 ms).
+         
+         NuGet Config files used:
+             C:\Users\mudassars\AppData\Roaming\NuGet\NuGet.Config
+     1>Done Building Project "D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln" (Restore target(s)) -- FAILED.
+
+Build FAILED.
+
+       "D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln" (Restore target) (1) ->
+       (Restore target) -> 
+         D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'Microsoft.NET.Test.Sdk (>= 18.0.1)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+         D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'Selenium.WebDriver (>= 4.38.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+         D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'Reqnroll.NUnit (>= 2.4.1)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+         D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'nunit (>= 4.4.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+         D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'NUnit3TestAdapter (>= 5.2.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+         D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.csproj : error NU1100: Unable to resolve 'FluentAssertions (>= 8.8.0)' for 'net8.0'. [D:\reqnroll-automation-sample\reqnroll-automation-sample\selenium_4\reqnroll.cloud.sln]
+
+    0 Warning(s)
+    6 Error(s)
+
+Time Elapsed 00:00:00.59

@@ -1,0 +1,206 @@
+accessibilityJob: false
+alwaysRunPostSteps: false
+appium: null
+autosplit: true
+betaFeature:
+    setPartiallyCompletedAsCompleted: false
+cacheKey: '{{ checksum "packages.txt" }}'
+captureScreenRecordingForScenarios: false
+codeDirectory: selenium_4
+collectLocalGitData: true
+combineTasksInMatrixMode: false
+concurrency: 3
+cypress: false
+differentialUpload:
+    enabled: false
+    forcedDisabled: false
+    ttlHours: null
+dynamicAllocation: false
+errorCategorizedOnFailureOnly: false
+framework:
+    additional_args: null
+    args:
+        appId: ""
+        appPath: ""
+        artifacts: false
+        autoGrantPermissions: false
+        avoidAppLaunch: false
+        customData: {}
+        darkMode: false
+        deviceSelectionStrategy: ""
+        devices: []
+        disableReleaseDevice: false
+        enableBluetooth: false
+        enableResultBundle: false
+        filters:
+            attributes: []
+        fixedIP: ""
+        isRealMobile: null
+        isVirtualDevice: false
+        language: ""
+        locale: ""
+        minorOsVersion: false
+        mitmProxy: false
+        mobileDC: null
+        networkHar: false
+        networkLogsOptions:
+            captureContent: false
+            excludeHosts: []
+            includeHosts: []
+        otherApps: []
+        platformName: ""
+        playwrightRD: false
+        preservedDevice: false
+        queueTimeout: 0
+        shards:
+            mappings: []
+        skipInstall: false
+        skipUninstallPreviousBuild: false
+        skipXMLOnRun: false
+        smartUI: null
+        testRemarks: false
+        testSuiteAppId: ""
+        testSuitePath: ""
+        uninstallPreviousBuild: false
+        xcTestPlanId: ""
+        xcTestPlanPath: ""
+    baseCommand: ""
+    defaultReports: false
+    discoveryFlags: []
+    discoveryMode: ""
+    discoveryType: ""
+    downloadURL: ""
+    flags: []
+    isTestNGXMLSuite: false
+    licenseKey: ""
+    name: ""
+    runnerFlags: []
+    toscaArgs: null
+    userdefinediscovery: false
+    version: ""
+    workingDirectory: ""
+globalPost:
+    commands: []
+    completed: false
+    disableEmail: false
+    downloadArtifacts: false
+    email:
+        linkValidity: 0
+        metaInfo: []
+        templatePath: ""
+        to: []
+    mode: ""
+    runson: ""
+    shell: ""
+    workingDirectory: ""
+globalPre:
+    cache: false
+    commands: []
+    completed: false
+    location: ""
+    maxRetries: 0
+    mode: ""
+    runson: ""
+    shell: ""
+    type: ""
+    workingDirectory: ""
+    yamlPath: null
+jobID: 5c314717-0468-421d-8aea-0dcd88dbf151
+jobLabel:
+    - selenium-bala
+    - linux
+    - autosplit
+key: '********'
+localHTTPProxy: ""
+ltOptions: {}
+maxRetries: 1
+maxRetriesPreSteps: 0
+mergeArtifacts: true
+meta: {}
+partialReports:
+    type: html
+    location: Report/
+    frameworkName: reqnroll
+    email:
+        to: []
+        metaInfo: []
+        linkValidity: 0
+    configPath: ""
+    configPathURL: ""
+platformConfig: null
+post:
+    - cat yaml/linux/reqnroll_hyperexecute_autosplit_sample.yaml
+postDirectives:
+    commands:
+        - cat yaml/linux/reqnroll_hyperexecute_autosplit_sample.yaml
+    shell: ""
+    workingDirectory: ""
+pre:
+    - dotnet build
+    - dotnet --version
+preDirectives:
+    commands:
+        - dotnet build
+        - dotnet --version
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+project:
+    id: 01JYZRHQTYCRG1ZBKSM7DKY7V5
+    name: LambdaTest Default Project
+    type: custom
+projectpath: ""
+regionConfig:
+    storage:
+        enabled: false
+        name: ""
+        platform: azure
+        region: ""
+    vm: []
+report: true
+retryOnFailure: true
+runson: linux
+runtime:
+    addons: []
+    language: dotnet
+    opts: {}
+    version: "8.0"
+slackChannel: ""
+sourcePayload:
+    verifySSL: true
+sprofilePath: ""
+storageType: ""
+testDiscovery:
+    autosubset: true
+    command: grep -rni 'Features' -e '@' --include=\*.feature | sed 's/.*@//'
+    mode: dynamic
+    type: raw
+testDiscoveryResultV3: []
+testRunnerCommand: dotnet test --filter "(Category=$test)"
+testSuites: []
+triggerMode: false
+triggerSource: CLI
+tunnelOpts:
+    testsPerTunnel: 10
+unzipPayload: false
+uploadArtefacts:
+    - email:
+        linkValidity: 0
+        metaInfo: []
+        to: []
+      name: Execution_Report
+      path:
+        - Report/**
+        - Reports/**
+    - email:
+        linkValidity: 0
+        metaInfo: []
+        to: []
+      name: Execution_Screenshots
+      path:
+        - Screenshots/**/**
+        - Reports/**/Screenshots/**
+user: mudassars
+version: "0.1"
+waitForArtefactsUpload: false
+whiteLabelProductTag: ""
